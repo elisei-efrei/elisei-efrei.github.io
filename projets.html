@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projets – Elisei-Daniel Jurgiu</title>
+<meta name="description" content="Portfolio d'Elisei-Daniel Jurgiu, étudiant en Bachelor Développeur Web & Applications à l'EFREI Paris. Recherche un stage alterné de 6 mois dès janvier 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#f8fafc}
+a{color:#172554;text-decoration:none}a:hover{color:#c2410c}
+ul{margin:0;padding:0;list-style:none}
+.card{transition:transform .2s ease, box-shadow .2s ease}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(23,37,84,.12)}
+@media (prefers-reduced-motion: reduce){.card{transition:none}.card:hover{transform:none}}
+</style>
+<style>html{scroll-behavior:smooth}@media (max-width:600px){h1{font-size:40px!important}}</style>
+</head>
+<body>
+<div style="font-family: Inter, Helvetica, Arial, sans-serif; color: #1e293b; font-size: 16px; line-height: 1.6; background: #f8fafc; min-height: 100vh; display: flex; flex-direction: column">
+<header style="background: #172554; color: #e2e8f0">
+  <nav style="max-width: 1120px; margin: 0 auto; padding: 18px 24px; display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: center; justify-content: space-between">
+    <a href="index.html" style="font-family: Sora, Inter, sans-serif; font-weight: 800; font-size: 20px; color: #ffffff">EJ<span style="color: #ff8a65">.</span></a>
+    <div style="display: flex; flex-wrap: wrap; gap: 6px 24px; font-size: 15px; font-weight: 500">
+      <a href="projets.html" aria-current="page" style="color: #ffffff; padding: 8px 0; border-bottom: 2px solid #ff8a65">Projets</a>
+      <a href="experience.html" style="color: #e2e8f0; padding: 10px 0">Expérience</a>
+      <a href="competences.html" style="color: #e2e8f0; padding: 10px 0">Compétences</a>
+      <a href="contact.html" style="color: #e2e8f0; padding: 10px 0">Contact</a>
+    </div>
+  </nav>
+  <div style="max-width: 1120px; margin: 0 auto; padding: 40px 24px 56px 24px; display: flex; flex-direction: column; gap: 8px">
+    <div style="font-size: 14px; font-weight: 700; letter-spacing: 0.12em; color: #ff8a65">PROJETS</div>
+    <h1 style="margin: 0; font-family: Sora, Inter, sans-serif; font-size: 44px; line-height: 1.15; font-weight: 800; color: #ffffff">Ce que j'ai construit</h1>
+    <p style="margin: 0; max-width: 640px; color: #cbd5e1; font-size: 18px">Les épreuves certifiantes de mon Bachelor : deux projets complets, côté interface et côté serveur.</p>
+  </div>
+</header>
+<main style="flex: 1">
+<section id="projets" style="max-width: 1120px; margin: 0 auto; padding: 56px 24px 80px 24px; display: flex; flex-direction: column; gap: 32px">
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
+      <article class="card" style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 12px">
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #c2410c">EC1 · FRONT-END</span><span style="font-size: 13px; color: #64748b">StreamFlix</span></div>
+        <h3 style="margin: 0; font-family: Sora, Inter, sans-serif; font-size: 20px; line-height: 1.3; color: #0f172a">Catalogue de séries en JavaScript natif</h3>
+        <p style="margin: 0; color: #475569; font-size: 15px">Site de trois pages alimenté par une API REST : recherche, filtres, tri, fiche détaillée et liste personnelle. Responsive mobile first, accessible, avec états de chargement et d'erreur.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto"><span style="background: #eef2ff; color: #172554; border-radius: 999px; padding: 3px 11px; font-size: 13px; font-weight: 500">HTML5</span><span style="background: #eef2ff; color: #172554; border-radius: 999px; padding: 3px 11px; font-size: 13px; font-weight: 500">CSS3</span><span style="background: #eef2ff; color: #172554; border-radius: 999px; padding: 3px 11px; font-size: 13px; font-weight: 500">JavaScript ES6+</span><span style="background: #eef2ff; color: #172554; border-radius: 999px; padding: 3px 11px; font-size: 13px; font-weight: 500">API REST</span></div>
+      </article>
+      <article class="card" style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 12px">
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #c2410c">EC2 · FRONT-END</span><span style="font-size: 13px; color: #64748b">StreamFlix</span></div>
+        <h3 style="margin: 0; font-family: Sora, Inter, sans-serif; font-size: 20px; line-height: 1.3; color: #0f172a">Refonte en React + TypeScript</h3>
+        <p style="margin: 0; color: #475569; font-size: 15px">Le même site transformé en application : composants réutilisables, navigation sans rechargement, liste en état global, connexion et formulaire d'envoi validé.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto"><span style="background: #eef2ff; color: #172554; border-radius: 999px; padding: 3px 11px; font-size: 13px; font-weight: 500">React</span><span style="background: #eef2ff; color: #172554; border-radius: 999px; padding: 3px 11px; font-size: 13px; font-weight: 500">TypeScript</span><span style="background: #eef2ff; color: #172554; border-radius: 999px; padding: 3px 11px; font-size: 13px; font-weight: 500">Vite</span><span style="background: #eef2ff; color: #172554; border-radius: 999px; padding: 3px 11px; font-size: 13px; font-weight: 500">React Router</span></div>
+      </article>
+      <article class="card" style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 12px">
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #c2410c">EC3 · BACK-END</span><span style="font-size: 13px; color: #64748b">Cyclonis</span></div>
+        <h3 style="margin: 0; font-family: Sora, Inter, sans-serif; font-size: 20px; line-height: 1.3; color: #0f172a">Back-end d'un service de vélos</h3>
+        <p style="margin: 0; color: #475569; font-size: 15px">Conception (MCD, UML) puis API MVC en programmation orientée objet : trajets en transactions, tarifs par héritage, télémétrie dans MongoDB, déploiement sécurisé avec Docker.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto"><span style="background: #eef2ff; color: #172554; border-radius: 999px; padding: 3px 11px; font-size: 13px; font-weight: 500">Node.js</span><span style="background: #eef2ff; color: #172554; border-radius: 999px; padding: 3px 11px; font-size: 13px; font-weight: 500">Express</span><span style="background: #eef2ff; color: #172554; border-radius: 999px; padding: 3px 11px; font-size: 13px; font-weight: 500">PostgreSQL</span><span style="background: #eef2ff; color: #172554; border-radius: 999px; padding: 3px 11px; font-size: 13px; font-weight: 500">MongoDB</span><span style="background: #eef2ff; color: #172554; border-radius: 999px; padding: 3px 11px; font-size: 13px; font-weight: 500">Docker</span></div>
+      </article>
+      <article class="card" style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 12px">
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #c2410c">EC4 · BACK-END</span><span style="font-size: 13px; color: #64748b">Cyclonis</span></div>
+        <h3 style="margin: 0; font-family: Sora, Inter, sans-serif; font-size: 20px; line-height: 1.3; color: #0f172a">API REST et GraphQL sécurisée</h3>
+        <p style="margin: 0; color: #475569; font-size: 15px">Ouverture de l'API à plusieurs clients : contrat d'API, authentification, gestion des droits, limitation des requêtes, tests automatisés et documentation Swagger.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto"><span style="background: #eef2ff; color: #172554; border-radius: 999px; padding: 3px 11px; font-size: 13px; font-weight: 500">REST</span><span style="background: #eef2ff; color: #172554; border-radius: 999px; padding: 3px 11px; font-size: 13px; font-weight: 500">GraphQL</span><span style="background: #eef2ff; color: #172554; border-radius: 999px; padding: 3px 11px; font-size: 13px; font-weight: 500">Tests</span><span style="background: #eef2ff; color: #172554; border-radius: 999px; padding: 3px 11px; font-size: 13px; font-weight: 500">Swagger</span></div>
+      </article>
+      <article class="card" style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 12px">
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #c2410c">CHALLENGE · 2<sup>e</sup> ANNÉE</span></div>
+        <h3 style="margin: 0; font-family: Sora, Inter, sans-serif; font-size: 20px; line-height: 1.3; color: #0f172a">Application web full-stack</h3>
+        <p style="margin: 0; color: #475569; font-size: 15px">Application en PHP orienté objet avec une architecture MVC, base PostgreSQL et front-end en JavaScript, avec tests, documentation et déploiement.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto"><span style="background: #eef2ff; color: #172554; border-radius: 999px; padding: 3px 11px; font-size: 13px; font-weight: 500">PHP</span><span style="background: #eef2ff; color: #172554; border-radius: 999px; padding: 3px 11px; font-size: 13px; font-weight: 500">MVC</span><span style="background: #eef2ff; color: #172554; border-radius: 999px; padding: 3px 11px; font-size: 13px; font-weight: 500">PostgreSQL</span></div>
+      </article>
+      <article class="card" style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 12px">
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #c2410c">CHALLENGE · 1<sup>re</sup> ANNÉE</span></div>
+        <h3 style="margin: 0; font-family: Sora, Inter, sans-serif; font-size: 20px; line-height: 1.3; color: #0f172a">Refonte d'un site e-commerce</h3>
+        <p style="margin: 0; color: #475569; font-size: 15px">Optimisation complète de l'UX/UI d'un site existant et refonte du design pour qu'il s'adapte à tous les écrans.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto"><span style="background: #eef2ff; color: #172554; border-radius: 999px; padding: 3px 11px; font-size: 13px; font-weight: 500">HTML5</span><span style="background: #eef2ff; color: #172554; border-radius: 999px; padding: 3px 11px; font-size: 13px; font-weight: 500">CSS3</span><span style="background: #eef2ff; color: #172554; border-radius: 999px; padding: 3px 11px; font-size: 13px; font-weight: 500">UX/UI</span></div>
+      </article>
+    </div>
+  </section>
+
+</main>
+<footer style="background: #172554; margin-top: auto"><div style="border-top: 1px solid #24356e; padding: 18px 24px; text-align: center; font-size: 14px; color: #94a3b8">© 2026 Elisei-Daniel Jurgiu · Bachelor Développeur Web &amp; Applications, EFREI Paris</div></footer>
+</div>
+</body>
+</html>
